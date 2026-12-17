@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0B0F"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BAKERY MOBILE | КЛИНЦЫ"
+            android:textColor="#FF1E42"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.06"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvUserBadge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ОАО «Клинцовский хлебокомбинат» • Seed: 240116"
+            android:textColor="#9494A8"
+            android:textSize="13sp"
+            android:paddingBottom="16dp" />
+
+        <!-- Блок авторизации -->
+        <LinearLayout
+            android:id="@+id/authCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/neon_card"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="АВТОРИЗАЦИЯ СОТРУДНИКА"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:paddingBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etLogin"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#1E1E2A"
+                android:hint="Логин (admin или operator)"
+                android:text="admin"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#777788"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="10dp" />
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#1E1E2A"
+                android:hint="Пароль"
+                android:text="admin123"
+                android:inputType="textPassword"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#777788"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="14dp" />
+
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#FF1E42"
+                android:text="ВОЙТИ В СИСТЕМУ"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Основная рабочая панель -->
+        <LinearLayout
+            android:id="@+id/mainPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <!-- Карточка расчёта смены -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/neon_card"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="РАСЧЁТ СМЕННОГО ЗАДАНИЯ"
+                    android:textColor="#FF1E42"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:paddingBottom="10dp" />
+
+                <EditText
+                    android:id="@+id/etShiftDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:background="#1E1E2A"
+                    android:text="2026-12-03"
+                    android:textColor="#FFFFFF"
+                    android:paddingHorizontal="12dp"
+                    android:layout_marginBottom="10dp" />
+
+                <Button
+                    android:id="@+id/btnCalcShift"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:backgroundTint="#FF1E42"
+                    android:text="РАССЧИТАТЬ ЗАДАНИЕ И СЫРЬЁ"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvPlanResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Нажмите кнопку выше для запуска алгоритма MRP"
+                    android:textColor="#E2E2EC"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="3dp" />
+            </LinearLayout>
+
+            <!-- Карточка заявок и отгрузки -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/neon_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ЗАЯВКИ ТОРГОВЫХ ТОЧЕК И ОТГРУЗКА"
+                    android:textColor="#FF1E42"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:paddingBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="10dp">
+
+                    <Button
+                        android:id="@+id/btnCreateOrder"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="#252536"
+                        android:text="+ ЗАЯВКА"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12sp"
+                        android:layout_marginEnd="6dp" />
+
+                    <Button
+                        android:id="@+id/btnShipFirst"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="#252536"
+                        android:text="ОТГРУЗИТЬ"
+                        android:textColor="#00E676"
+                        android:textSize="12sp"
+                        android:layout_marginStart="6dp" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnRefresh"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:backgroundTint="#1B1B28"
+                    android:text="ОБНОВИТЬ СПИСОК"
+                    android:textColor="#9494A8"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:id="@+id/tvOrdersList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Загрузка списка заявок..."
+                    android:textColor="#E2E2EC"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="3dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
